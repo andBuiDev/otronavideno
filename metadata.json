@@ -1,0 +1,5 @@
+{
+  "name": "Amigo Navideño AI",
+  "description": "A festive Secret Santa application powered by Gemini. Organize draws, generate shareable reveal links, and use AI to generate personalized Christmas poems for the reveal.",
+  "requestFramePermissions": []
+}
